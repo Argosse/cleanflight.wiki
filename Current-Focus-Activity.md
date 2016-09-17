@@ -13,9 +13,9 @@ receiver queries 0x04 for measurement: cf::   if( GPS && GPSAVAILABLE ){ sendMea
 
 receiver queries address 0x05: cleanflight reports 'yes we are here'
 
-receiver queries 0x04 for type: cf reports 'we are a voltage sensor' (we will be reporting .4f decimal data? lat/lon)
+receiver queries 0x05 for type: cf reports 'we are a voltage sensor' (we will be reporting .4f decimal data? lat/lon)
 
-receiver queries 0x04 for measurement: cf::   if( GPS && GPSAVAILABLE ){ sendMeasurement( GPS[lon] ); }
+receiver queries 0x05 for measurement: cf::   if( GPS && GPSAVAILABLE ){ sendMeasurement( GPS[lon] ); }
 
 
 
